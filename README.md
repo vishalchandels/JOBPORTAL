@@ -6,9 +6,6 @@ Happy coding! This project is a comprehensive learning experience designed to em
 
 **Created by:** Arun.webcode
 
-## Live Demo
-
-You can access the live hosted version of the Job Portal [here](https://jobportal-live.onrender.com).
 
 ## Tech Stack
 
